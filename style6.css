@@ -1,0 +1,28 @@
+  body {
+      background-color: #0b0f19;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+
+    }
+
+    .bebo {
+      display: flex;
+      justify-content: center;
+    
+    }
+
+    .hhh {
+      background-color: #111827;
+      text-align: center;
+    
+    }
+    .Habiba {
+      background-color:#0b0f19 ;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 6px;
+    
+    }
+    h1{
+        color: rgb(61, 102, 216);
+    }
